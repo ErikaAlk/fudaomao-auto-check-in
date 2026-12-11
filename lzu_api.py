@@ -20,7 +20,7 @@ SESSION_PATH = os.path.join(BASE_DIR, "session.json")
 COOKIES_PATH = os.path.join(BASE_DIR, "cookies.txt")
 PIC_DIR = os.path.join(BASE_DIR, "pic")
 
-GATEWAY = "https://gateway.lzu.edu.cn:9000"
+GATEWAY = "https://gateway.lzu.edu.cn"
 FDM_BASE = "https://fdm.lzu.edu.cn/wec-counselor-attendance-apps"
 FDM_ENTRY = FDM_BASE + "/student/mobileStudent/index.html"
 UA = "Mozilla/5.0 (Linux; Android 15; wv) MicroMessenger/8.0.47"
